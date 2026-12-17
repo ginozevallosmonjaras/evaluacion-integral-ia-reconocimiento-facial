@@ -17,9 +17,9 @@ Resultado: **24 documentos**.
 
 ## 2. Archivos
 
-- `scopus_export.csv`: exportacion completa de Scopus (24 documentos, con citas y abstracts)
+- `scopus_export_Dec 16-2026_....csv`: exportacion completa de Scopus (24 documentos, con citas y abstracts)
 - `autores_indice_h.csv`: autores de los 3 articulos mas citados con su indice h en Scopus
-- `articulos/`: PDFs de los 3 articulos mas citados
+- PDFs de los 3 articulos mas citados: `Articulo1_...pdf`, `Articulo2_MohamadNezami_2020.pdf`, `Articulo3_...pdf`
 
 ## 3. Los 3 articulos mas citados
 
